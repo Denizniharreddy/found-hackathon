@@ -1,0 +1,29 @@
+{
+  "name": "promptwar",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "test": "node --import ./tests/alias-loader.mjs --test tests/*.test.mjs",
+    "test:supabase": "node --test tests/supabase-data-api.test.mjs"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.12.7",
+    "@supabase/supabase-js": "^2.120.0",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^1.89.0",
+    "next": "16.5.1",
+    "qrcode": "^1.5.4",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.1",
+    "tailwindcss": "4.3.3"
+  }
+}
